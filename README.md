@@ -33,8 +33,8 @@ moya-statya-privet-mir
 $ slug "Café déjà vu" --sep _
 cafe_deja_vu
 
-$ echo "Длинный заголовок статьи" | slug --max-len 15
-dlinnyy
+$ echo "Длинный заголовок статьи" | slug --max-len 20
+dlinnyy-zagolovok
 ```
 
 ## Usage
