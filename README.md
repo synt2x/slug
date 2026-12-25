@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/synt2x/slug/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/slug/actions/workflows/ci.yml)
 
-**English** · [Русский](README.ru.md)
 
 🔗 A tiny CLI that turns any text into a lowercase, URL-safe slug. Transliterates Cyrillic, strips accents with Unicode NFKD, collapses separators and truncates to `--max-len` without cutting words — **zero dependencies, one file**.
 
