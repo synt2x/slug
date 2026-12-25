@@ -20,14 +20,14 @@ Or run the script directly:
 
 ```bash
 chmod +x slug.py
-./slug.py "Моя статья"
+./slug.py "My article"
 ```
 
 ## 🧪 Examples
 
 ```bash
 # Cyrillic, punctuation, default separator
-slug "Моя статья: Привет, мир!"
+slug "My article: Hello, world!"
 # moya-statya-privet-mir
 
 # Accents are stripped, underscores instead of dashes
@@ -35,7 +35,7 @@ slug "Café déjà vu" --sep _
 # cafe_deja_vu
 
 # Read from stdin and cut at a word boundary
-echo "Длинный заголовок статьи" | slug --max-len 20
+echo "A very long article title here" | slug --max-len 20
 # dlinnyy-zagolovok
 ```
 
